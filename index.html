@@ -1,0 +1,2002 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по географии</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по географии для учителей по преподаванию учебного предмета в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Таблицы, карты, контурные карты, работа с текстом, фактический материал, причинно-следственные связи, дифференциация заданий, формирующее оценивание. Белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 900px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 3px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      border-width: 3px;
+      padding: 11px 13px 11px 41px;
+      font-weight: 850;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по географии • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#problems">проблемы</a>
+        <a href="#facts">факты</a>
+        <a href="#maps">карты</a>
+        <a href="#text">текст</a>
+        <a href="#tasks">задания</a>
+        <a href="#differentiation">дифференциация</a>
+        <a href="#links">связи</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#errors">ошибки</a>
+        <a href="#motivation">мотивация</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по географии</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебного предмета в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, систематизировать работу
+          с фактическим материалом, географическими картами, текстами, таблицами и заданиями,
+          а также выстроить подготовку к экзамену через диагностику, дифференциацию помощи,
+          трёхуровневые задания и формирующее оценивание.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">печать / pdf</button>
+          <a class="btn" href="#diagnostics">таблица диагностики</a>
+          <a class="btn" href="#maps">работа с картами</a>
+          <a class="btn" href="#differentiation">дифференциация заданий</a>
+          <a class="btn" href="#checklist">чек-лист учителя</a>
+          <a class="btn" href="#support">поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="краткая информация о документе">
+        <h3>быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>14</strong>
+            <span>разделов</span>
+          </div>
+          <div class="metric">
+            <strong>16</strong>
+            <span>таблиц</span>
+          </div>
+          <div class="metric">
+            <strong>7+</strong>
+            <span>примеров заданий</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: методические рекомендации А.А. Лобжанидзе, Э.М. Амбарцумовой, С.Е. Дюковой,
+          2020 г., анализ типичных проблем подготовки участников ЕГЭ по географии,
+          открытые банковские материалы ФИПИ.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. зачем нужен проект</h2>
+      <p>
+        Частой причиной учебной неуспешности обучающихся является слабая сформированность
+        метапредметных умений и/или существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        География требует одновременного владения фактическим материалом, умением работать
+        с картами, таблицами, диаграммами, текстами и устанавливать причинно-следственные
+        и пространственно-временные связи. Слабоуспевающий ученик часто не «не хочет учиться»,
+        а не понимает, как связаны карта, текст, таблица и ответ.
+      </p>
+      <p>
+        Проект помогает учителю выстроить адресную работу: диагностировать дефицит,
+        систематизировать факты, отработать карты и тексты, научить работать с заданиями
+        и использовать формирующее оценивание.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> по итогам диагностики складывается содержательная
+          картина проблем в обучении каждого класса, которая берётся за основу адресной
+          корректировки методики работы учителя и образовательных программ.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Какой ответ?»,
+          но и <strong>«Как ты это узнал: по карте, тексту, таблице или связи?»</strong>
+        </p>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>2. диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает
+        в классе или у конкретного ученика.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 1. карта диагностики по географии</caption>
+          <thead>
+            <tr>
+              <th>признак проблемы</th>
+              <th>что проверять</th>
+              <th>первый шаг учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Слабые читательские навыки и работа с информацией</td>
+              <td>
+                Умение понять условие, найти данные в таблице, тексте, карте, диаграмме,
+                определить вопрос и единицы измерения.
+              </td>
+              <td>
+                Учить выписывать ключевые слова, пересказывать условие своими словами,
+                находить ответ в тексте, таблице или карте.
+              </td>
+            </tr>
+            <tr>
+              <td>Недостаточное усвоение фактического материала</td>
+              <td>
+                Знание столиц, крупных стран, регионов России, ведущих производителей,
+                крупных центров отраслей, АЭС, плотности населения.
+              </td>
+              <td>
+                Вводить опорные таблицы «страна — столица», «регион — центр», работать
+                с контурными картами, систематизировать факты.
+              </td>
+            </tr>
+            <tr>
+              <td>Неумение интегрировать физико- и экономико-географические знания</td>
+              <td>
+                Комплексная характеристика стран и регионов, особенности природы, населения,
+                хозяйства, природопользования.
+              </td>
+              <td>
+                Учить связывать природные условия, ресурсы, хозяйство и экологические проблемы
+                в единую цепочку.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабые причинно-следственные и пространственно-временные связи</td>
+              <td>
+                Объяснение особенностей природы, населения и хозяйства, изменение давления
+                с высотой, часовые зоны, зональные и азональные закономерности.
+              </td>
+              <td>
+                Вводить схемы: причина → процесс → следствие → пример территории.
+              </td>
+            </tr>
+            <tr>
+              <td>Недостаточное усвоение понятий и терминов</td>
+              <td>
+                Циклон, антициклон, воспроизводство населения, урбанизация, миграция,
+                отрасль международной специализации.
+              </td>
+              <td>
+                Работать над полным набором признаков понятия, использовать карточки
+                «термин — признаки — пример».
+              </td>
+            </tr>
+            <tr>
+              <td>«Бытовое», а не научное знание</td>
+              <td>
+                Ошибочные представления о населении и хозяйстве Китая, Японии, развивающихся стран.
+              </td>
+              <td>
+                Сравнивать статистические данные, разбирать типы воспроизводства,
+                уровни урбанизации, структуру хозяйства.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабая сформированность умений работать с картой</td>
+              <td>
+                Атрибуция карты, чтение легенды, определение координат, масштаба, расстояний.
+              </td>
+              <td>
+                Регулярно использовать карту как источник информации, а не только как иллюстрацию.
+              </td>
+            </tr>
+            <tr>
+              <td>Невнимательное чтение вопроса</td>
+              <td>
+                Ученик отвечает не на тот вопрос, путает страну и регион, порядок величин.
+              </td>
+              <td>
+                Учить разбирать инструкцию: что нужно сделать, в каком порядке, в каких единицах.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>3. типичные проблемы по географии</h2>
+      <p>
+        Анализ подготовки обучающихся, балансирующих на грани минимального балла, показывает,
+        что трудности связаны не только с отдельными темами, но и с общим непониманием
+        географического языка, карт и связей.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">факты</span>
+          <h3>слабое знание фактов</h3>
+          <p>
+            Обучающиеся плохо знают столицы, крупные страны, регионы России, ведущих
+            производителей и крупные центры отраслей.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">карты</span>
+          <h3>работа с картой</h3>
+          <p>
+            Не умеют проводить атрибуцию карты, читать легенду, определять координаты,
+            масштаб и расстояния.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">связи</span>
+          <h3>причинно-следственные связи</h3>
+          <p>
+            Затрудняются объяснить особенности природы, населения и хозяйства,
+            изменить давление с высотой, определить время в часовых зонах.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">понятия</span>
+          <h3>неполное усвоение понятий</h3>
+          <p>
+            Усваивают только один признак понятия, например «циклон — вихрь в атмосфере»,
+            но не всю совокупность признаков.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">бытовое знание</span>
+          <h3>ошибочные представления</h3>
+          <p>
+            Считают, что для всех развивающихся стран характерны высокие показатели
+            рождаемости, а для Японии и Южной Кореи — высокий естественный прирост.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">инструкция</span>
+          <h3>невнимательное чтение вопроса</h3>
+          <p>
+            Отвечают не на тот вопрос, путают страну и регион, порядок величин,
+            используют неверный масштаб карты.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="facts">
+      <h2>4. работа с фактическим материалом</h2>
+      <p>
+        Освоение основного фактического материала по разделам «Население мира»,
+        «Мировое хозяйство», «Страноведение», «География России» связано с выучиванием
+        определённого объёма фактов. Помощь в запоминании могут оказать систематизирующие
+        таблицы.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 2. опорные таблицы для запоминания фактов</caption>
+          <thead>
+            <tr>
+              <th>тема</th>
+              <th>что включить в таблицу</th>
+              <th>как использовать</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Население мира</td>
+              <td>
+                Крупнейшие страны по численности населения, города-миллионеры,
+                типы воспроизводства, показатели рождаемости и смертности.
+              </td>
+              <td>
+                Ранжировать, сравнивать, дополнять новыми данными, работать с контурной картой.
+              </td>
+            </tr>
+            <tr>
+              <td>Мировое хозяйство</td>
+              <td>
+                Ведущие страны — производители и экспортёры промышленной и сельскохозяйственной
+                продукции, крупные центры отраслей.
+              </td>
+              <td>
+                Добавлять факторы размещения, объяснять специализацию стран.
+              </td>
+            </tr>
+            <tr>
+              <td>Страноведение</td>
+              <td>
+                Столицы, форма правления, административное устройство, площадь, население,
+                особенности природы и хозяйства.
+              </td>
+              <td>
+                Составлять комплексную характеристику, сравнивать страны по плану.
+              </td>
+            </tr>
+            <tr>
+              <td>География России</td>
+              <td>
+                Регионы, крупные центры промышленности, АЭС, плотность населения,
+                природные зоны и почвы.
+              </td>
+              <td>
+                Работать с контурной картой, устанавливать соответствие «центр — регион».
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> изучение должно быть поэтапным. Первый шаг — усвоение
+          первой «пятёрки» стран по численности населения, площади, производству продукции.
+          Второй шаг — формирование пространственного представления о размещении объектов
+          на контурной карте.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 3. пример опорной таблицы «страна — столица — особенность»</caption>
+          <thead>
+            <tr>
+              <th>страна</th>
+              <th>столица</th>
+              <th>ключевая особенность для запоминания</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Китай</td>
+              <td>Пекин</td>
+              <td>Наибольшая численность населения, старый тип воспроизводства.</td>
+            </tr>
+            <tr>
+              <td>Индия</td>
+              <td>Нью-Дели</td>
+              <td>Вторая страна по численности, молодой тип воспроизводства.</td>
+            </tr>
+            <tr>
+              <td>Япония</td>
+              <td>Токио</td>
+              <td>Архи­пелаг, высокая урбанизация, стареющее население.</td>
+            </tr>
+            <tr>
+              <td>Германия</td>
+              <td>Берлин</td>
+              <td>Федеративная республика, развитая промышленность.</td>
+            </tr>
+            <tr>
+              <td>Россия</td>
+              <td>Москва</td>
+              <td>Самая большая по площади страна, трансконтинентальная.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="maps">
+      <h2>5. работа с географической картой</h2>
+      <p>
+        Географическая карта — один из основных источников географической информации.
+        Умение извлекать из карт разнообразную информацию чрезвычайно важно для освоения
+        предмета. У слабо подготовленных обучающихся картографические умения сформированы
+        недостаточно, они практически не используют карты-приложения к варианту КИМ.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 4. алгоритм работы с картой</caption>
+          <thead>
+            <tr>
+              <th>этап</th>
+              <th>действие ученика</th>
+              <th>на что обращать внимание</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>чтение легенды</td>
+              <td>
+                Расшифровать условные обозначения: границы, центры, направления, линии,
+                полезные ископаемые.
+              </td>
+              <td>
+                Цвет, штриховка, цифры, подписи, масштаб.
+              </td>
+            </tr>
+            <tr>
+              <td>определение территории</td>
+              <td>
+                Найти страну, регион, город, объект, о котором идёт речь.
+              </td>
+              <td>
+                Географическое положение, соседние объекты, координаты.
+              </td>
+            </tr>
+            <tr>
+              <td>определение масштаба</td>
+              <td>
+                Понять, какой масштаб указан на фрагменте карты.
+              </td>
+              <td>
+                Не использовать неверный масштаб при измерении расстояний.
+              </td>
+            </tr>
+            <tr>
+              <td>установление связей</td>
+              <td>
+                Связать объект с природными условиями, населением, хозяйством.
+              </td>
+              <td>
+                Карта помогает актуализировать факты и иллюстрировать связи.
+              </td>
+            </tr>
+            <tr>
+              <td>проверка вывода</td>
+              <td>
+                Сверить ответ с вопросом задания и данными карты.
+              </td>
+              <td>
+                Не приписывать карте того, чего в ней нет.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>приём: картографический диктант</h3>
+      <p>
+        Работа по памяти. Учитель называет объекты (столицы, порты, центры отраслей),
+        ученики наносят их на контурную карту без атласа. Это выявляет реальный пробел
+        в знании фактов, который невозможно скрыть подглядыванием в учебник.
+      </p>
+      <ul>
+        <li>начинайте с малого: 5–7 объектов;</li>
+        <li>используйте только изученные темы;</li>
+        <li>проверяйте взаимоконтролем в парах.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при работе с контурной картой обозначайте не только страны
+          и центры, но и границы государств и регионов России. Используйте задания
+          на установление соответствия «центр размещения отрасли — регион».
+        </p>
+      </div>
+    </section>
+
+    <section id="text">
+      <h2>6. работа с текстом и смысловое чтение</h2>
+      <p>
+        Очень важно формировать умения, связанные со смысловым чтением. Для этого можно
+        предлагать составление плана параграфа, сжатый или развёрнутый пересказ,
+        переформулирование вопросов, выделение определений и признаков понятий.
+      </p>
+
+      <h3>рекомендации</h3>
+      <ul>
+        <li>составление плана параграфа учебника;</li>
+        <li>сжатый или развёрнутый пересказ части параграфа;</li>
+        <li>переформулирование вопросов;</li>
+        <li>выделение определений, признаков понятий;</li>
+        <li>выписывание ключевых слов и составление рассказов с их использованием;</li>
+        <li>сравнение описаний географических объектов по определённому плану.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 5. стратегия работы с текстом задания</caption>
+          <thead>
+            <tr>
+              <th>этап</th>
+              <th>действие ученика</th>
+              <th>контрольный вопрос</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>до чтения</td>
+              <td>
+                Прочитать заголовок, вопрос, первые и последние предложения абзацев.
+              </td>
+              <td>
+                О чём будет текст? Какие ключевые слова я ожидаю?
+              </td>
+            </tr>
+            <tr>
+              <td>во время чтения</td>
+              <td>
+                Подчеркнуть факты, даты, названия, отрицания, связки.
+              </td>
+              <td>
+                Где находится ответ на конкретный вопрос?
+              </td>
+            </tr>
+            <tr>
+              <td>после чтения</td>
+              <td>
+                Пересказать суть своими словами, проверить ответ по тексту.
+              </td>
+              <td>
+                Соответствует ли мой ответ данным в тексте?
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> в формировании смыслового чтения важно взаимодействие
+          всех учителей школы. Это метапредметное умение, которое поддерживается
+          на разных предметах.
+        </p>
+      </div>
+    </section>
+
+    <section id="tasks">
+      <h2>7. работа с заданиями и инструкциями</h2>
+      <p>
+        У значительной части обучающихся недостаточно сформирована функциональная
+        грамотность, и им трудно понять, о чём их спрашивают в задании. Помочь можно,
+        разбирая задание по вопросам.
+      </p>
+
+      <h3>вопросы для разбора задания</h3>
+      <ol class="algorithm">
+        <li>Что дано в таблице или на карте к заданию?</li>
+        <li>Что говорится в тексте задания об объектах?</li>
+        <li>Связь между какими характеристиками нужно установить?</li>
+        <li>Какое из показаний самое низкое, какое самое высокое?</li>
+        <li>Какая существует закономерность?</li>
+        <li>Как переформулировать закономерность для решения задачи?</li>
+        <li>Какой объект имеет самое низкое значение, а значит, и наибольшую высоту?</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Пример задания:</strong> на метеостанциях 1, 2 и 3, расположенных
+          на склоне горы на разной высоте, были одновременно проведены измерения
+          атмосферного давления. Расположите метеостанции в порядке увеличения их высоты
+          над уровнем моря.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 6. анализ сложных формулировок в заданиях</caption>
+          <thead>
+            <tr>
+              <th>фраза в задании</th>
+              <th>частая ошибка ученика</th>
+              <th>правильное действие</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>«Расположите в порядке убывания...»</td>
+              <td>Пишет в порядке возрастания.</td>
+              <td>Подчеркнуть слово «убывания», проверить крайние значения.</td>
+            </tr>
+            <tr>
+              <td>«Укажите регион России...»</td>
+              <td>Называет страну или область Европы.</td>
+              <td>Ограничить поиск только территорией РФ.</td>
+            </tr>
+            <tr>
+              <td>«Используя данные таблицы...»</td>
+              <td>Использует знания из головы, игнорируя цифры.</td>
+              <td>Ответ должен строго базироваться на числах в условии.</td>
+            </tr>
+            <tr>
+              <td>«Определите по карте...»</td>
+              <td>Отвечает по памяти, не глядя на карту.</td>
+              <td>Сначала прочитать легенду и найти объект на карте.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="differentiation">
+      <h2>8. дифференциация заданий по степени трудности</h2>
+      <p>
+        Для слабоуспевающих важно предлагать выбор варианта выполнения. Ниже пример
+        градации одного типа задания (определение объекта по координатам).
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 7. примеры трёхвариантных заданий</caption>
+          <thead>
+            <tr>
+              <th>уровень</th>
+              <th>задание</th>
+              <th>помощь / опора</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Облегчённый</td>
+              <td>
+                Найти объект на карте мира, где параллели и меридианы проведены через каждые 20°.
+              </td>
+              <td>
+                Ученик видит сетку, просто считает деления.
+              </td>
+            </tr>
+            <tr>
+              <td>Средний</td>
+              <td>
+                Найти объект по указанным координатам на карте мира (без подробной сетки).
+              </td>
+              <td>
+                Нужно самостоятельно определить интервал сетки.
+              </td>
+            </tr>
+            <tr>
+              <td>Повышенный</td>
+              <td>
+                Найти объект по координатам на новой карте (например, России), поставив точку
+                там, где линии не проведены явно.
+              </td>
+              <td>
+                Требуется перенос навыка и точное позиционирование.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> изменение условий задачи должно быть постепенным.
+          Меняйте только одно условие за раз (например, сначала меняем масштаб, потом территорию).
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 8. дифференциация помощи на уроке</caption>
+          <thead>
+            <tr>
+              <th>вид помощи</th>
+              <th>когда применяется</th>
+              <th>пример действия учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>подсказка элементов карты</td>
+              <td>
+                ученик не умеет анализировать изображение или карту
+              </td>
+              <td>
+                учитель указывает на ключевые элементы изображения или легенду
+              </td>
+            </tr>
+            <tr>
+              <td>подсказка источников информации</td>
+              <td>
+                ученик не знает материал
+              </td>
+              <td>
+                учитель рекомендует атлас, справочник, интернет-ресурс
+              </td>
+            </tr>
+            <tr>
+              <td>пошаговый алгоритм</td>
+              <td>
+                ученик не может выполнить задание целиком
+              </td>
+              <td>
+                учитель предлагает план выполнения задания (см. таблицу 4)
+              </td>
+            </tr>
+            <tr>
+              <td>образец выполнения</td>
+              <td>
+                ученик не понимает, что требуется
+              </td>
+              <td>
+                учитель показывает пример выполнения аналогичного задания
+              </td>
+            </tr>
+            <tr>
+              <td>снижение сложности</td>
+              <td>
+                ученик испытывает сильный стресс
+              </td>
+              <td>
+                учитель предлагает более простое задание для создания ситуации успеха
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="links">
+      <h2>9. причинно-следственные и пространственно-временные связи</h2>
+      <p>
+        Одна из самых частых причин неуспеха — неумение объяснять, почему одни регионы
+        богаче других, почему в одних местах выше давление, как меняется климат с высотой.
+        Учителю нужно вводить ясные схемы и опорные цепочки.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 9. схема причинно-следственной связи в географии</caption>
+          <thead>
+            <tr>
+              <th>компонент</th>
+              <th>что фиксировать</th>
+              <th>пример</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>причина</td>
+              <td>
+                Физический закон, ресурс, историческое событие, политическое решение.
+              </td>
+              <td>
+                Наличие месторождений железной руды и коксующегося угля.
+              </td>
+            </tr>
+            <tr>
+              <td>процесс</td>
+              <td>
+                Что происходит в природе или экономике под действием причины.
+              </td>
+              <td>
+                Развитие металлургической промышленности.
+              </td>
+            </tr>
+            <tr>
+              <td>следствие</td>
+              <td>
+                Непосредственный результат процесса.
+              </td>
+              <td>
+                Рост городов, улучшение транспортной инфраструктуры.
+              </td>
+            </tr>
+            <tr>
+              <td>долгосрочное влияние</td>
+              <td>
+                Изменение структуры хозяйства, экологии, расселения.
+              </td>
+              <td>
+                Формирование промышленного района, экологические проблемы.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический совет:</strong> для слабоуспевающих начните с простых цепочек:
+          «Природа → Ресурсы → Хозяйство → Люди». Затем усложняйте, добавляя транспорт,
+          историю и политику.
+        </p>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <h2>10. формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику
+        понять, насколько успешно идёт сам учебный процесс, а не только зафиксировать
+        итоговый результат.
+      </p>
+
+      <h3>принципы</h3>
+      <ul>
+        <li>оценивание ученика относительно его самого, а не относительно других;</li>
+        <li>проверка развития навыков, а не приписывание способностей;</li>
+        <li>быстрая и оперативная обратная связь;</li>
+        <li>поиск лучших учебных достижений, а не только типичных ошибок;</li>
+        <li>открытость и понятность критериев;</li>
+        <li>регулярность: оценивание встроено в урок;</li>
+        <li>участие ученика в самооценке и взаимопроверке.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 10. лист самодиагностики и самооценки</caption>
+          <thead>
+            <tr>
+              <th>умение или понятие</th>
+              <th>«+» высокий</th>
+              <th>«+/-» средний</th>
+              <th>«–» низкий</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Соотношу понятия «воспроизводство населения», «урбанизация», «миграция» с тематическим содержанием курса</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Имею представление о признаках понятий</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Осознаю необходимость выполнения заданий для тренировки</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Умею распознавать понятия</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Владею умением различать понятия и их проявления</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Владею умением различать особенности (признаки) понятий</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 11. виды оценивания на уроках географии</caption>
+          <thead>
+            <tr>
+              <th>вид</th>
+              <th>когда проводится</th>
+              <th>цель</th>
+              <th>инструменты</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>предварительное</td>
+              <td>
+                в начале года или перед новой темой.
+              </td>
+              <td>
+                выяснить уровень готовности, обнаружить пробелы в фактах, картах, понятиях.
+              </td>
+              <td>
+                мини-диагностика, устный опрос, таблица «знаю / не знаю», работа с картой.
+              </td>
+            </tr>
+            <tr>
+              <td>текущее</td>
+              <td>
+                в процессе обучения.
+              </td>
+              <td>
+                констатировать достижения, корректировать способ действия, развивать самоконтроль.
+              </td>
+              <td>
+                карточки с алгоритмом, взаимопроверка контурных карт, анализ ошибки.
+              </td>
+            </tr>
+            <tr>
+              <td>промежуточное</td>
+              <td>
+                после большой темы или раздела.
+              </td>
+              <td>
+                проверить соответствие результата требованиям и довести до нужного уровня.
+              </td>
+              <td>
+                опорная таблица, тематическая работа, защита характеристики региона.
+              </td>
+            </tr>
+            <tr>
+              <td>итоговое</td>
+              <td>
+                после изучения курса или его части.
+              </td>
+              <td>
+                зафиксировать уровень освоения знаний и умений.
+              </td>
+              <td>
+                комбинированная проверочная работа, разбор типичных ошибок.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит правило или факт, записывает верное решение,
+          приводит свой пример.
+        </p>
+      </div>
+    </section>
+
+    <section id="errors">
+      <h2>11. типичные ошибки и как их предотвращать</h2>
+      <p>
+        Системная работа с типичными ошибками помогает учителю не просто исправить конкретное
+        задание, а сформировать у ученика устойчивый способ действия.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 12. сводная карта типичных ошибок</caption>
+          <thead>
+            <tr>
+              <th>ошибка</th>
+              <th>как проявляется</th>
+              <th>что делать учителю</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Незнание фактического материала</td>
+              <td>
+                Ученик не может назвать столицу, регион, крупный центр, ведущую страну.
+              </td>
+              <td>
+                Вводить опорные таблицы, работать с контурными картами, систематизировать факты.
+              </td>
+            </tr>
+            <tr>
+              <td>Неумение интегрировать физико- и экономико-географические знания</td>
+              <td>
+                Комплексная характеристика стран и регионов вызывает большие сложности.
+              </td>
+              <td>
+                Учить связывать природные условия, ресурсы, хозяйство и экологические проблемы.
+              </td>
+            </tr>
+            <tr>
+              <td>Ошибки в причинно-следственных связях</td>
+              <td>
+                Не объясняет, почему в одних регионах выше давление, другие часовые пояса и т.п.
+              </td>
+              <td>
+                Вводить схемы: причина → процесс → следствие → пример территории.
+              </td>
+            </tr>
+            <tr>
+              <td>Неполное усвоение понятий</td>
+              <td>
+                Усваивает один признак понятия, но не всю совокупность.
+              </td>
+              <td>
+                Работать над полным набором признаков понятия, использовать карточки.
+              </td>
+            </tr>
+            <tr>
+              <td>Бытовые представления</td>
+              <td>
+                Ошибочные представления о населении и хозяйстве Китая, Японии, развивающихся стран.
+              </td>
+              <td>
+                Сравнивать статистические данные, разбирать типы воспроизводства и уровни урбанизации.
+              </td>
+            </tr>
+            <tr>
+              <td>Ошибки в работе с картой</td>
+              <td>
+                Неверная атрибуция, игнорирование легенды, неверный масштаб.
+              </td>
+              <td>
+                Системная работа с картой: легенда → объекты → масштаб → связи → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>Невнимательное чтение вопроса</td>
+              <td>
+                Отвечает не на тот вопрос, путает страну и регион, порядок величин.
+              </td>
+              <td>
+                Учить разбирать инструкцию: что нужно сделать, в каком порядке, в каких единицах.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="motivation">
+      <h2>12. мотивация и ситуация успеха</h2>
+      <p>
+        Для достижения высоких результатов в учёбе самое главное — это высокая мотивация
+        и создание ситуаций успеха.
+      </p>
+
+      <h3>виды мотивации</h3>
+      <ul>
+        <li>социальная мотивация — стремление хорошо учиться для будущего, для поступления в вуз;</li>
+        <li>познавательная мотивация — интерес к предмету, новой информации, удовольствие от процесса открытия нового.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> только социальной мотивации мало. Достижению успеха
+          на экзамене способствует прежде всего познавательная мотивация. Решение задач,
+          требующее активной деятельности школьников, только один из вариантов развития
+          познавательного интереса к предмету. Также эффективны яркий рассказ учителя,
+          показ интересного видеофрагмента или защита проекта по географии, который напрямую
+          затрагивает интересы школьников и связан с перспективами развития их населенного пункта.
+        </p>
+      </div>
+
+      <h3>создание ситуации успеха</h3>
+      <ul>
+        <li>одноразовое снижение сложности выполняемого задания;</li>
+        <li>предоставление возможности прорабатывать материал в собственном темпе;</li>
+        <li>организация индивидуальных или групповых занятий;</li>
+        <li>переход к следующим темам только после полного усвоения изучаемого материала.</li>
+      </ul>
+    </section>
+
+    <section id="checklist">
+      <h2>13. чек-лист учителя географии</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля
+        обучающихся рискует не преодолеть минимальный порог. Пункты можно отмечать
+        прямо на странице. Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">проведена диагностика: факты, карты, тексты, понятия, связи, инструкции.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены тематические наборы заданий из открытого банка ФИПИ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">на уроках используется вопрос «Как ты это узнал: по карте, тексту, таблице или связи?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют выделять ключевые слова и пересказывать условие.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается полный набор признаков географических понятий.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используются опорные таблицы «страна — столица», «регион — центр».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">есть системная работа с контурными картами и картографическими диктантами.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается работа с таблицами, диаграммами и статистическими данными.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">разбираются причинно-следственные и пространственно-временные связи.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют работать с инструкцией и порядком записи ответа.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется дифференциация помощи и разноуровневые задания.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">создаются ситуации успеха и поддерживается познавательная мотивация.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики заполняют листы самодиагностики и самооценки.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовка к экзамену не подменяет обучение географии как предмету.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>14. о проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей географии, методистов,
+            классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется фактическому материалу, картам, текстам, понятиям,
+            причинно-следственным связям и дифференциации помощи.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>актуальность</h3>
+          <p>
+            Основой служат методические рекомендации по анализу типичных ошибок участников ЕГЭ
+            по географии. Формат экзаменационных заданий может изменяться, поэтому
+            перед практическим использованием нужно сверять нумерацию и критерии
+            с действующей спецификацией.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит
+            рекламы и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>15. поддержать проект</h2>
+      <div class="support-card">
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>телефон для перевода:</strong></span>
+          <a class="phone" href="tel:+79202275676">+7 920 227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по географии • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "+7 920 227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("номер скопирован в буфер обмена.");
+        } else {
+          showToast("не удалось скопировать. номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("не удалось скопировать. номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
